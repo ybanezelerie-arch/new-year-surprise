@@ -23,7 +23,20 @@ function openPanel(name) {
   const template = document.getElementById(name + "Template");
   if (!template) return;
   modalContent.replaceChildren(template.content.cloneNode(true));
-  backdrop.hidden = false;
+
+// Apply a different background theme to each popup
+const modal = backdrop.querySelector(".modal");
+
+modal.classList.remove(
+  "modal-letter",
+  "modal-memories",
+  "modal-flower",
+  "modal-song"
+);
+
+modal.classList.add("modal-" + name);
+
+backdrop.hidden = false;
   document.body.style.overflow = "hidden";
   if (name === "memories") setupMemoryUpload();
   if (name === "song") {
