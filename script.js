@@ -91,6 +91,7 @@ function burst(x,y){
 }
 let lastBurst=0;
 function animate(now){
+  
   ctx.clearRect(0,0,width,height);
   if(now-lastBurst>1050){burst((.15+Math.random()*.7)*width,(.12+Math.random()*.42)*height);lastBurst=now;}
   particles=particles.filter(p=>p.life>0);
@@ -115,3 +116,9 @@ for (let i = 0; i < 220; i++) {
   star.style.setProperty("--delay", (-Math.random() * 5) + "s");
   starfield.appendChild(star);
 }
+// Keep gift icon colors after clicking
+document.querySelectorAll(".gift-card").forEach(card => {
+  card.addEventListener("click", () => {
+    card.classList.add("is-selected");
+  });
+});
