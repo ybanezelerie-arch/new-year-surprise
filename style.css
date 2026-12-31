@@ -353,3 +353,30 @@ main{position:relative;z-index:3;min-height:100vh}.screen{min-height:100vh;width
   color: #ffffff;
   box-shadow: 0 0 18px rgba(145, 201, 154, 0.7);
 }
+
+
+/* ===== INDIVIDUAL POPUP BACKGROUNDS ===== */
+
+/* My Letter - Pink */
+.modal.modal-letter {
+  background: linear-gradient(145deg, #49243b, #21152f) !important;
+  border-color: #f7a8c4;
+}
+
+/* Our Song - Pink */
+.modal.modal-song {
+  background: linear-gradient(145deg, #49243b, #21152f) !important;
+  border-color: #f7a8c4;
+}
+
+/* Memories - Green */
+.modal.modal-memories {
+  background: linear-gradient(145deg, #204b3b, #142334) !important;
+  border-color: #91c99a;
+}
+
+/* Flower - Green */
+.modal.modal-flower {
+  background: linear-gradient(145deg, #204b3b, #142334) !important;
+  border-color: #91c99a;
+}
