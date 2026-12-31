@@ -337,3 +337,19 @@ main{position:relative;z-index:3;min-height:100vh}.screen{min-height:100vh;width
   color: #ffffff;
   box-shadow: 0 0 18px rgba(145, 201, 154, 0.8);
 }
+
+/* ===== CLICKED GIFT ICON COLORS ===== */
+
+.gift-card.is-selected[data-panel="letter"] .gift-icon,
+.gift-card.is-selected[data-panel="song"] .gift-icon {
+  background: #f7a8c4;
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(247, 168, 196, 0.7);
+}
+
+.gift-card.is-selected[data-panel="memories"] .gift-icon,
+.gift-card.is-selected[data-panel="flower"] .gift-icon {
+  background: #91c99a;
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(145, 201, 154, 0.7);
+}
