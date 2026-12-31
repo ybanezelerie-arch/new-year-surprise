@@ -314,3 +314,26 @@ main{position:relative;z-index:3;min-height:100vh}.screen{min-height:100vh;width
     font-size: 16px;
   }
 }
+
+
+/* ===== GIFT ICON COLORS WHEN CLICKED ===== */
+
+/* PINK: My Letter and Our Song */
+.gift-card[data-panel="letter"]:focus .gift-icon,
+.gift-card[data-panel="song"]:focus .gift-icon,
+.gift-card[data-panel="letter"]:active .gift-icon,
+.gift-card[data-panel="song"]:active .gift-icon {
+  background: #f7a8c4;
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(247, 168, 196, 0.8);
+}
+
+/* GREEN: Memories and Flower */
+.gift-card[data-panel="memories"]:focus .gift-icon,
+.gift-card[data-panel="flower"]:focus .gift-icon,
+.gift-card[data-panel="memories"]:active .gift-icon,
+.gift-card[data-panel="flower"]:active .gift-icon {
+  background: #91c99a;
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(145, 201, 154, 0.8);
+}
